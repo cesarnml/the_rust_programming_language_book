@@ -4,22 +4,22 @@ A personal progress tracker as I work through [*The Rust Programming Language*](
 
 ## Table of Contents
 
-- [ ] [Foreword](https://rust-book.cs.brown.edu/foreword.html)
-- [ ] [Introduction](https://rust-book.cs.brown.edu/ch00-00-introduction.html)
+- [x] ~~[Foreword](https://rust-book.cs.brown.edu/foreword.html)~~ (done 2026-08-15)
+- [x] ~~[Introduction](https://rust-book.cs.brown.edu/ch00-00-introduction.html)~~ (done 2026-08-15)
 
-- [ ] [Chapter 1: Getting Started](https://rust-book.cs.brown.edu/ch01-00-getting-started.html)
-  - [ ] Installation
-  - [ ] Hello, World!
-  - [ ] Hello, Cargo!
+- [x] ~~[Chapter 1: Getting Started](https://rust-book.cs.brown.edu/ch01-00-getting-started.html)~~ (done 2026-08-15)
+  - [x] ~~Installation~~ (done 2026-08-15)
+  - [x] ~~Hello, World!~~ (done 2026-08-15)
+  - [x] ~~Hello, Cargo!~~ (done 2026-08-15)
 
 - [ ] [Chapter 2: Programming a Guessing Game](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html)
 
-- [ ] [Chapter 3: Common Programming Concepts](https://rust-book.cs.brown.edu/ch03-00-common-programming-concepts.html)
-  - [ ] Variables and Mutability
-  - [ ] Data Types
-  - [ ] Functions
-  - [ ] Comments
-  - [ ] Control Flow
+- [x] ~~[Chapter 3: Common Programming Concepts](https://rust-book.cs.brown.edu/ch03-00-common-programming-concepts.html)~~ (done 2026-08-15)
+  - [x] ~~Variables and Mutability~~ (done 2026-08-15)
+  - [x] ~~Data Types~~ (done 2026-08-15)
+  - [x] ~~Functions~~ (done 2026-08-15)
+  - [x] ~~Comments~~ (done 2026-08-15)
+  - [x] ~~Control Flow~~ (done 2026-08-15)
 
 - [ ] [Chapter 4: Understanding Ownership](https://rust-book.cs.brown.edu/ch04-00-understanding-ownership.html)
   - [ ] What is Ownership?
@@ -141,7 +141,11 @@ A personal progress tracker as I work through [*The Rust Programming Language*](
 
 ### Chapter 01
 
-* note 1
-* note 2
-* etc
-* as I see fit
+### Chapter 02
+
+### Chapter 03 
+
+### Chapter 04
+
+### Chapter 05
+
