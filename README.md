@@ -12,7 +12,7 @@ A personal progress tracker as I work through [*The Rust Programming Language*](
   - [x] ~~Hello, World!~~ (done 2026-08-15)
   - [x] ~~Hello, Cargo!~~ (done 2026-08-15)
 
-- [ ] [Chapter 2: Programming a Guessing Game](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html)
+- [x] ~~[Chapter 2: Programming a Guessing Game](https://rust-book.cs.brown.edu/ch02-00-guessing-game-tutorial.html)~~ (done 2026-08-15)
 
 - [x] ~~[Chapter 3: Common Programming Concepts](https://rust-book.cs.brown.edu/ch03-00-common-programming-concepts.html)~~ (done 2026-08-15)
   - [x] ~~Variables and Mutability~~ (done 2026-08-15)
@@ -142,9 +142,11 @@ A personal progress tracker as I work through [*The Rust Programming Language*](
 ### Chapter 01
 
 ### Chapter 02
+
 - ::new - new is an _associated function_ on a type ... you know this because of the double colon preceeding new() (think class method)
 - .expect("message") released the Ok value for Result type if no Err was returned ... pretty neat ... but if error was return then program will crash with message
 - Cargo.toml dependency versions allow for patch upgrades but will not by default allow for minor upgrades ^0.8.5 = "0.8.5" --> pinned to minor
+- shadowing is often uses when you want to convert value from one type to another type (String --> number)
 
 ### Chapter 03 
 
